@@ -6,6 +6,8 @@ Henry Briscoe · University of Salzburg · UNIGIS MSc (CE), 2026
 
 [Read the thesis in the University of Salzburg repository](https://eplus.uni-salzburg.at/urn/urn:nbn:at:at-ubs:1-67963)
 
+**Reader guide:** [Question and findings](#in-brief) · [Results table](#selected-results) · [Method and limitations](docs/method-and-limitations.md) · [Portfolio overview](https://henryb-gis.github.io/)
+
 ## In brief
 
 Does a richer building reconstruction materially change a strategic noise map once
